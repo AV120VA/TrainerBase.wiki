@@ -1,5 +1,3 @@
-# Redux State
-
 ```javascript
 
 store: {
