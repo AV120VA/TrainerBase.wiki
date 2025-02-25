@@ -235,7 +235,7 @@ Deletes an existing post.
     }
     ```
 
-## Comments
+## Comments Routes
 
 ### Get all comments for a post
 
