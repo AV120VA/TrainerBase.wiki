@@ -21,7 +21,7 @@ store: {
                 updated_at: "2025-02-25T14:30:45.123456"
             },
             2: {
-                id: 12,
+                id: 2,
                 title: 'Wow I cant believe this!',
                 content: 'Wow so cool man!',
                 likes: 28,
